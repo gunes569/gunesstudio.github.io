@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="GÜNEŞ — oyunlar, modlar, yapay zekâ ve yazılım projeleri.">
+<meta name="theme-color" content="#101820">
+<title>GÜNEŞ — Games, Mods & Studio</title>
+<style>
+:root{--bg:#0b1118;--panel:#111c27;--line:#263746;--text:#edf4f7;--muted:#a6b6c2;--accent:#e5b95c;--cyan:#7cc9d4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(11,17,24,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.18em}.mark{width:34px;height:34px;border:1px solid var(--accent);border-radius:50%;display:grid;place-items:center;color:var(--accent);font-size:19px}.links{display:flex;gap:24px;color:var(--muted);font-size:14px}.links a:hover{color:var(--text)}button{font:inherit;cursor:pointer}.lang{border:1px solid var(--line);background:transparent;color:var(--text);border-radius:8px;padding:8px 11px}
+.hero{padding:104px 0 88px;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 80% 20%,rgba(124,201,212,.09),transparent 38%),radial-gradient(ellipse at 20% 80%,rgba(229,185,92,.07),transparent 35%)}
+.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.2em;font-size:12px;font-weight:700}.hero h1{font-size:clamp(44px,8vw,86px);line-height:1.02;letter-spacing:-.055em;margin:18px 0 22px;max-width:850px}.hero h1 span{color:var(--accent)}.lead{max-width:630px;color:var(--muted);font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:#17202a;font-weight:750}.btn.secondary{background:transparent;color:var(--text);border-color:var(--line)}
+section{padding:76px 0;border-bottom:1px solid var(--line)}.section-top{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:28px}.kicker{color:var(--cyan);font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:700}h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.035em;margin:7px 0 0}.section-intro{color:var(--muted);max-width:520px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:24px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(17,28,39,.92),rgba(13,21,29,.92));border-radius:12px;min-height:205px;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-3px);border-color:#567080}.number{color:var(--accent);font-size:12px;letter-spacing:.12em}.card h3{font-size:21px;margin:14px 0 8px}.card p{color:var(--muted);margin:0;font-size:14px}.status{display:inline-block;margin-top:18px;padding:4px 8px;border:1px solid var(--line);border-radius:5px;color:var(--cyan);font-size:11px;letter-spacing:.06em}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.about p{color:var(--muted)}.principles{border-left:1px solid var(--line);padding-left:25px}.principles div{padding:12px 0;border-bottom:1px solid var(--line)}.principles strong{display:block}.principles span{color:var(--muted);font-size:14px}
+.contact{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:30px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}.contact p{color:var(--muted);margin:6px 0 0}footer{padding:28px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){.links{display:none}.hero{padding:76px 0 66px}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr;gap:20px}.principles{padding-left:18px}.section-top{display:block}.section-intro{margin-top:12px}.contact{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top"><span class="mark">☼</span><span>GÜNEŞ</span></a>
+<nav class="links"><a href="#projects" data-tr="Projeler" data-en="Projects">Projeler</a><a href="#about" data-tr="Hakkımızda" data-en="About">Hakkımızda</a><a href="#contact" data-tr="İletişim" data-en="Contact">İletişim</a></nav>
+<button class="lang" id="lang" type="button" aria-label="Change language">EN</button>
+</div></header>
+<main id="top">
+<div class="hero"><div class="wrap">
+<div class="eyebrow" data-tr="Bağımsız dijital üretim" data-en="Independent digital creation">Bağımsız dijital üretim</div>
+<h1 data-tr="Fikirlerden <span>gerçek</span> projelere." data-en="From ideas to <span>real</span> projects.">Fikirlerden <span>gerçek</span> projelere.</h1>
+<p class="lead" data-tr="GÜNEŞ; oyun, mod, yapay zekâ ve yazılım alanlarında yeni fikirler geliştiren bağımsız bir dijital stüdyo." data-en="GÜNEŞ is an independent digital studio exploring ideas across games, mods, artificial intelligence and software.">GÜNEŞ; oyun, mod, yapay zekâ ve yazılım alanlarında yeni fikirler geliştiren bağımsız bir dijital stüdyo.</p>
+<div class="actions"><a class="btn" href="#projects" data-tr="Projeleri keşfet" data-en="Explore projects">Projeleri keşfet</a><a class="btn secondary" href="#about" data-tr="GÜNEŞ hakkında" data-en="About GÜNEŞ">GÜNEŞ hakkında</a></div>
+</div></div>
+<section id="projects"><div class="wrap">
+<div class="section-top"><div><div class="kicker" data-tr="Çalışma alanlarımız" data-en="What we do">Çalışma alanlarımız</div><h2 data-tr="Üretim alanları" data-en="Areas of creation">Üretim alanları</h2></div><p class="section-intro" data-tr="Farklı alanlarda geliştirilen projeler, tek bir çatı altında." data-en="Projects across different fields, brought together under one roof.">Farklı alanlarda geliştirilen projeler, tek bir çatı altında.</p></div>
+<div class="grid">
+<article class="card"><div class="number">01 / GAMES</div><h3>Güneş Games</h3><p data-tr="Özgün oyun fikirleri, oynanış deneyimleri ve geliştirme çalışmaları." data-en="Original game concepts, gameplay experiences and development.">Özgün oyun fikirleri, oynanış deneyimleri ve geliştirme çalışmaları.</p><span class="status" data-tr="Hazırlanıyor" data-en="In development">Hazırlanıyor</span></article>
+<article class="card"><div class="number">02 / MODS</div><h3>Güneş Mods</h3><p data-tr="Sevilen oyunlara yeni sistemler, içerikler ve farklı deneyimler." data-en="New systems, content and fresh experiences for existing games.">Sevilen oyunlara yeni sistemler, içerikler ve farklı deneyimler.</p><span class="status" data-tr="Hazırlanıyor" data-en="In development">Hazırlanıyor</span></article>
+<article class="card"><div class="number">03 / AI</div><h3>Güneş AI</h3><p data-tr="Günlük işleri ve üretim süreçlerini kolaylaştıran akıllı araçlar." data-en="Useful intelligent tools that simplify everyday tasks and creative work.">Günlük işleri ve üretim süreçlerini kolaylaştıran akıllı araçlar.</p><span class="status" data-tr="Araştırma aşamasında" data-en="Research">Araştırma aşamasında</span></article>
+<article class="card"><div class="number">04 / STUDIO</div><h3>Güneş Studio</h3><p data-tr="Tasarım, dijital içerik ve yaratıcı üretim çalışmaları." data-en="Design, digital content and creative production.">Tasarım, dijital içerik ve yaratıcı üretim çalışmaları.</p><span class="status" data-tr="Sürekli gelişiyor" data-en="Ongoing">Sürekli gelişiyor</span></article>
+<article class="card"><div class="number">05 / SOFTWARE</div><h3>Güneş Software</h3><p data-tr="İşe yarayan, erişilebilir ve sade yazılım çözümleri." data-en="Practical, accessible and straightforward software solutions.">İşe yarayan, erişilebilir ve sade yazılım çözümleri.</p><span class="status" data-tr="Planlama aşamasında" data-en="Planned">Planlama aşamasında</span></article>
+<article class="card"><div class="number">06 / LAB</div><h3>Güneş Lab</h3><p data-tr="Deneyler, prototipler ve gelecekteki projeler için fikir alanı." data-en="An experimental space for prototypes and future ideas.">Deneyler, prototipler ve gelecekteki projeler için fikir alanı.</p><span class="status" data-tr="Açık fikir alanı" data-en="Open ideas">Açık fikir alanı</span></article>
+</div></div></section>
+<section id="about"><div class="wrap about">
+<div><div class="kicker" data-tr="Biz kimiz?" data-en="Who we are">Biz kimiz?</div><h2 data-tr="Merakla başlar.<br>Üreterek gelişir." data-en="It starts with curiosity.<br>It grows through making.">Merakla başlar.<br>Üreterek gelişir.</h2><p data-tr="GÜNEŞ'in amacı yalnızca fikir üretmek değil; fikirleri zaman içinde çalışan, paylaşılabilir projelere dönüştürmek. Her proje küçük adımlarla gelişir." data-en="GÜNEŞ is about more than ideas: it is about turning them into working, shareable projects over time. Every project grows one step at a time.">GÜNEŞ'in amacı yalnızca fikir üretmek değil; fikirleri zaman içinde çalışan, paylaşılabilir projelere dönüştürmek. Her proje küçük adımlarla gelişir.</p></div>
+<div class="principles"><div><strong data-tr="Özgünlük" data-en="Originality">Özgünlük</strong><span data-tr="Kendi fikrini ve yaklaşımını geliştirmek." data-en="Developing our own ideas and approach.">Kendi fikrini ve yaklaşımını geliştirmek.</span></div><div><strong data-tr="Erişilebilirlik" data-en="Accessibility">Erişilebilirlik</strong><span data-tr="Mümkün olduğunca çok kişinin kullanabileceği işler üretmek." data-en="Making work that as many people as possible can use.">Mümkün olduğunca çok kişinin kullanabileceği işler üretmek.</span></div><div><strong data-tr="Sürekli gelişim" data-en="Continuous improvement">Sürekli gelişim</strong><span data-tr="Denemek, öğrenmek ve daha iyisini yapmak." data-en="Experimenting, learning and improving.">Denemek, öğrenmek ve daha iyisini yapmak.</span></div></div>
+</div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="kicker" data-tr="İletişim" data-en="Get in touch">İletişim</div><h2 data-tr="Bir fikrin mi var?" data-en="Have an idea?">Bir fikrin mi var?</h2><p data-tr="İletişim adresi yakında burada olacak." data-en="A contact address will be published here soon.">İletişim adresi yakında burada olacak.</p></div><a class="btn secondary" href="#top" data-tr="Yukarı dön ↑" data-en="Back to top ↑">Yukarı dön ↑</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> GÜNEŞ. <span data-tr="Tüm hakları saklıdır." data-en="All rights reserved.">Tüm hakları saklıdır.</span></span><span data-tr="Bağımsız dijital stüdyo" data-en="Independent digital studio">Bağımsız dijital stüdyo</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+let language='tr';
+document.getElementById('lang').addEventListener('click',()=>{
+ language=language==='tr'?'en':'tr';
+ document.documentElement.lang=language;
+ document.querySelectorAll('[data-tr]').forEach(el=>{
+  const value=el.getAttribute('data-'+language);
+  if(value!==null) el.innerHTML=value;
+ });
+ document.getElementById('lang').textContent=language==='tr'?'EN':'TR';
+});
+</script>
+</body>
+</html>
